@@ -4,9 +4,6 @@ PyTorch implementation of **CycleGAN** for unpaired image-to-image translation, 
 
 > **Paper:** [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/abs/1703.10593)
 > Jun-Yan Zhu, Taesung Park, Phillip Isola, Alexei A. Efros — ICCV 2017
-
-> **Reference implementation:** [Aladdin Persson's ML Collection](https://github.com/aladdinpersson/Machine-Learning-Collection/tree/master/ML/Pytorch/GANs/CycleGAN)
-
 ---
 
 ## What is CycleGAN?
